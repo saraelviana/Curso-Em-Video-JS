@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input_valor_dinamico</title>
+    <style>
+        body{
+            background: rgb(190, 145, 235);
+        }
+
+
+    </style>
+</head>
+<body>
+
+    <h2>Formulario_Valor dinamico</h2>
+    <form>
+        Turma: <input type="text" name="form_turma_usuario" id="form_nome_usuario"
+        onkeyup="receberTurmaUsuario()"> <br>
+        <small> "Formulario com valor dinamico" </small> <br>
+
+        campo recebeu valor : <input type="text" name="receber_turma_usuario" id="receber_turma_usuario"> <br>
+
+        <p>Valor do campo: <span id="valor_form_turma_usuario"></span></p>
+
+
+
+    </form>
+    <script>
+        let nomeUsuario = document.getElementsByName("form_nome_usuario");
+        console.log(nomeUsuario);
+        //enviar os dados para o arquivo index.html utilizando o atributo ID
+        document.getElementById("valor_form_nome_usuario").innerHTML=nomeUsuario[0].defaultValue;
+        console.log(turmaUsuario)
+
+        document.getElementById("valor_form_turma_usuario").innerHTML = turmaUsuario;
+
+        //chamar a função quando o usuario digitar algum valor no campo "form_turma_usuario"
+        function receberTurmaUsuario(params) {
+            var turmaUsuario = document.getElementById("form_turma_usuario").value;
+
+            document.getElementById("receber_turma_usuario").value = turmaUsuario;
+            // enviar as dados do formulario do arquivo index.html utilizando o atributo ID
+
+            
+        }
+
+
+
+    </script>
+
+    
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aula006</title>
+    <style>
+        body{
+            background-color: rgb(215, 169, 224);
+            color: aliceblue;
+            font: normal 20pt arial;
+          
+            }
+            p{
+                font-size:larger;
+                color: #e9e5ec;
+            }
+    </style>
+</head>
+<body>
+    oi meu amor
+    <p>
+        vamos ali
+    </p>
+    <script>
+        //var n1 = window.prompt('digite um numero:') //string
+        var n1 = Number(window.prompt('digite o primeiro numero :'))
+        var n2 = Number(window.prompt('digite o segundo numero:')) 
+        var s = n1 + n2  
+        window.alert('a soma e'+s)
+        // entao temos que converter de string para number
+        // window.prompt mesmo que eu digite um numero ele trata como STRING e nao number, pois e uma caracteristica do comand
+
+        // para conversao temos
+        // Number.parseInt -> numero inteiro - 3 , 4 
+        //var n1 = Number.parseInt(window.prompt('digite o primeiro numero :'))
+
+        // Number.parseFloat -> numero decimal - 0.3 ,0.4
+        //var n1 = Number.Float(window.prompt('digite o primeiro numero :'))
+
+        // mais podemos deixar o JS escolher sozinho conforme for digitado
+        // Number
+        //assim:
+        // var n1 = Number(window.prompt('digite o primeiro numero :'))
+
+        //----------------------------------------------------------------------------------------------------------------------------------------------------
+
+        // # E SE EU QUISER INVERTER DE NUMBER PARA STRING !
+        // tambem existe 2 maneiras
+        // Strin(n)
+        // exemplo -> window.alert('a soma e'+String(s))
+
+        // n.toString()
+        // exemplo-> window.alert('a soma e'+s.toString())
+
+        // fomos para o termnal
+        // vamos testar no NodJs
+		//* Ctrl+shifit e crase
+		//* terminal -> novo terminal
+		//	digite NODE 
+		
+		//> var s = 'JavaScript' // tanto faz aspas simples ou duplas
+		//> s // digitando s vai aparecer
+		//'JavaScript' 
+		//> 'JavaScript'  // se eu mandar mostra o que estava antes 
+		//> 'eu estou estudando s'
+		//'eu estou estudando s'  // ele vai mostrar
+		//> 'eu estou estudando '+ s'   // de uma lado eu tenho uma estring e do outro lado tambem entao
+		                              // o + serve para concatenar
+		//'eu estou estudando JavaScript'
+		//>ctrl  + L e para limpar
+
+  
+  
+    </script>
+</body>
+</html>

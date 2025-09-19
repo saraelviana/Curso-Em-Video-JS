@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time futebel</title>
+    <style>
+        body{
+            background-color: rgb(109, 139, 75);
+        }
+    </style>
+</head>
+<body>
+    <h1>Qual e o seu time de Futebol</h1>
+    <form action="">
+        Digite aqui o nome do seu Time <input type="text" name="nome" id="nome" placeholder="Nome do seu Time">
+        <br> Vamos checar SE E BOM  <input type="button" value="VERIFICAR" onclick="check()" >
+
+
+
+
+    </form>
+    <div id="res">
+
+    </div>
+    <script>
+        function check(params) {
+            var nome=window.document.querySelector("input#nome");
+            var res=window.document.querySelector("div#res");
+            var nome=('nome.value') 
+            var nome='vasco' 
+            res.innerHTML=nome
+            if (nome=='vasco') {
+                res.innerHTML='seu time e bom mas nao e o top'
+                //se deixar este + antes da = vai aparecer junto o nome vasco
+                
+            } res.innerHTML='Este e o time'
+            
+        }
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos_DOM</title>
+    <style>
+        div#area{
+            font:normal 20pt arial; /*na ordem - fonte da letra*/
+            background: rgb(127, 219, 127); /*fundo da tela*/
+            color: black; /*cor da letra*/
+            width:200px ; /*manter a largura*/
+            height: 200px; /*manter a altura*/
+            line-height: 200px; /*letras n omeio mas no cant esquerdo*/
+            text-align: center;/*centralizou a frase no meio */
+
+
+        }
+    </style>
+    
+</head>
+<body>
+    <div id = 'area' > <!-- assim html fica limpo-->
+        Interagir...
+
+
+    </div>
+
+    <script>
+            var a = window.document.getElementById('area')
+           a.addEventListener('click',clicar) 
+           a.addEventListener('mouseenter',entrar)
+           a.addEventListener('mouseout',sair)
+           /*vai ficar prestando atenção em um determinado evento*/
+
+        function clicar(params) {
+        
+            a.innerText = 'clicou'
+            a.style.background="red" /*de verde vai para red*/
+            
+        }
+        function entrar(){
+            a.innerText="Entrou"
+        }
+        function sair(params) {
+            a.innerText="saiu"
+            a.style.background="green"
+            
+        }
+
+    </script>
+    
+</body>
+</html>
+<!--para descobrir o erro vai em inspecter do navegador, vai abrir o dvtool do chrome -->

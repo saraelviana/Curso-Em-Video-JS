@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>seletores-TagName</title>
+
+    <style>
+        body{
+            background-color: rgb(138, 138, 221);
+            color: aliceblue;
+            font: normal 20pt arial;
+          
+            }
+            p{
+                font-size:larger;
+                color: #e9e5ec;
+            }
+    </style>
+</head>
+<body>
+    <h1>Iniciando estudos DOM</h1>
+    <p>
+        aqui vai o resultado
+    </p>
+    <p>
+        Apredendo a usar <strong>DOM</strong> em Javascript
+    </p>
+    <div>
+        Clique aqui Mane
+    </div>
+
+<script>
+// vamos criar uma VARIAVEL para poder selecionar os objetos
+
+//var p1=window.document.getElementsByTagName('p')[0]
+// aqui como elements esta no plural temos que dizer que e o primeiro paragrafo [0] inicia se com o zero
+// se trocaro [0] por [1] vai aparecer
+// -> estar escrito assim:Apredendo a usaro DOM em JavaScript
+// Este [] vai ser melhor usado quando estiver mos usando a Tag no plural Elements
+
+//window.document.write("esta escrito assim:"+p1.innerText)
+//innertext -> e o texto que esta dentro do 1 paragrafo
+// + e contcatenar
+
+// vamos mudar
+var p1 = window.document.getElementsByTagName('p')[1]
+p1.style.color = 'black' // o 1 <p> ficou com as letras pretas
+                        // color -> sao as letras
+
+// outro exemplo
+//var corpo = window.document.body // criamos 1 variavel para mexer no fundo 
+//corpo.style.background ='red' // aqui e o fundo vermelho
+
+//window.document.write(p1.innerHTML) // exiet o innertText e o innertHTML
+// innertText -> mostra o resultado , como ja viu sem as formataçoes 
+// innertHTML -> mostra o resultado mas com todo o CSS (negrito) que esta na linha 
+        //    -> mostra tudo <strong>DOM</strong> incluisive as tag
+
+//window.alert(p1.innerHTML)
+
+
+
+</script>
+    
+</body>
+</html>

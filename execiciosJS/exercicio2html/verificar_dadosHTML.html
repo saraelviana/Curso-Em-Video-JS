@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificar Dados 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Verificador de Dados</h1>
+    </header>
+    <section>
+
+        <div>
+            <p>Ano de nascimento: 
+            <input type="number" name="txtano" id="txtano"min="10"> </p>
+            <p>sexo:
+        <!--radio e a bolinha--> <!--checked ja aparece masrcado assim o usuario sabem que tem que dicidir apenas-->
+            <input type="radio" name="radsex" id="masc" checked> 
+            <label for="masc">masculino</label>
+            <input type="radio" name="radsex" id="fem">
+            <label for="fem">femenino</label>
+            <input type="radio" name="radsex" id="oculto">
+            <label for="oculto">anonimo</label>
+            </p>
+            <!-- o motivo de ter 2 radio com o mesmo Nome e que se deixar os nomes  DIFERENTES e: -->
+            <!-- Se deixar assim : type="radio" name="radM" - mASCULINO
+                                                name="radF" - fEMENINO
+                ele permite que as 2 opçoes seja marcada ao mesmo tempo e nao deixa DESMARCA
+                Iso acontece quando o NAME e DIFERENTE
+                Por isso input type="radio" name="radsex" para as 2 OPÇOES como o mesmo nome esta correta
+                Por isso no JS nao da para selecionar por ID ou por SELETOR
+                Deve ser selecionado por getElementByName --> 
+            <p>
+                <input type="button" value="verificar" onclick="verificar()"> 
+                <!-- apenas quando adicionado o ONCLICK e acionado o disparador do JS-->
+                <!-- onclick vai acionar o metodo quando clicarno botao-->
+            </p>
+
+            
+        </div>
+
+        <div id="res">
+            Preencha os dados acima para ver o resultado
+            
+        </div>
+       
+       <div id="foto">
+            <img id="imagem" src="fotoanonimo150.png" alt="Foto">
+        </div>
+    </section>
+    <footer>
+        <p>&copy;Neno_Kika_LL</p>
+    </footer>
+    <script src="script.js"></script>
+    <script src="JS.js"></script>
+    
+</body>
+</html>

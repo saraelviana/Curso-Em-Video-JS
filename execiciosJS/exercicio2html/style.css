@@ -1,0 +1,30 @@
+header{
+    text-align: center;
+    color: beige;
+
+
+}
+
+body{
+    background: rgb(70, 142, 236);
+    font:normal 15pt arial;
+
+}
+
+section{
+    background-color: antiquewhite; /*cor de fundo das Div*/
+    border-radius: 10px; /*arredondamento dos cantos*/
+    padding: 15px; /*preenchimento vertical*/
+    width: 500px;/*largura que vai ser preenchida*/
+    margin: auto;/*margem*/
+    box-shadow: 3px 3px 100px rgba(5, 1, 1, 0.363);
+                /*150px so com este nao altera nada*/
+                    /*30px aqui a "sombra" desceu , ja altera*/
+                        /*150px aqui fica espalhado, sprey*/
+}
+footer{
+    color: aliceblue; /*cor das letras*/
+    text-align: center; /*centralização das letras*/
+    font-style: italic;
+}
+  

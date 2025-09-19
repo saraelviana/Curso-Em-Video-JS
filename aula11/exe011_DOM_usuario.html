@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exe011_somado-numeros</title>
+    <style>
+        body{
+        font: normal 18pt Arial;
+        background-color: rgb(169, 117, 218);
+        }
+        input{
+            font:normal 18pt Arial;
+            width: 100px;
+        }
+        div#res{
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Somando valores</h1>
+
+    
+    <input type="number" name="txtn1"id="txtn1"> +
+    <input type="number" name="txtn2" id="txtn2">
+    <input type="button" value="Somar" onclick="somar()">
+    <!--tenho 1 name e um ID-->
+    <!-- name e importante para 1 coisa e ID importante para outra-->
+     <!-- PHP o name e muito importante-->
+    <div id="res">
+        Resulado
+    </div>
+     <script>
+        function somar(params) {
+        var tn1= window.document.getElementById('txtn1')
+
+        var tn2= window.document.querySelector('input#txtn2')
+        /*vou selecionar pelo input neste caso o TXTn2*/
+        var res=window.document.getElementById('res')
+
+        var n1 = Number(tn1.value)
+        var n2 = Number(tn2.value)
+        /*quando ele vem de uma caixa de texto, ele vem texto, temos que modelar */
+        var s=n1+n2
+        
+        res.innerHTML = s ;
+        /*nao funcionaou assim 
+        res.innertHTML = 'A soma entre ${n1} e ${n2} e ${s}*/
+        
+
+            
+        }
+
+
+     </script>
+    
+</body>
+</html>
